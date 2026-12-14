@@ -44,8 +44,8 @@ const ContinueWatching: React.FC<ContinueWatchingProps> = ({ profile }) => {
       <h2 className="row-title">Continue Watching for {profile}</h2>
       <div className="card-row">
         {continueWatching.map((pick, index) => (
-          <Link to={pick.link} key={index} className="pick-card">
-            <img src={pick.imgSrc} alt={pick.title} className="pick-image" />
+          <Link to={pick.link} key={pick.link} className="pick-card">
+            <img src={pick.imgSrc} alt={pick.title} className="pick-image" loading="lazy" decoding="async" />
             <div className="overlay">
               <div className="pick-label">{pick.title}</div>
             </div>
