@@ -56,12 +56,12 @@ const TopPicksRow: React.FC<TopPicksRowProps> = ({ profile }) => {
       <div className="card-row">
       {topPicks.map((pick, index) => (
           <div 
-            key={index} 
+            key={pick.route} 
             className="pick-card" 
             onClick={() => navigate(pick.route)}
             style={{ animationDelay: `${index * 0.2}s` }} // Adding delay based on index
           >
-            <img src={pick.imgSrc} alt={pick.title} className="pick-image" />
+            <img src={pick.imgSrc} alt={pick.title} className="pick-image" loading="lazy" decoding="async" />
             <div className="overlay">
               <div className="pick-label">{pick.title}</div>
             </div>
